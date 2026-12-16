@@ -1,0 +1,21 @@
+# Local credentials and signing material
+*.der
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+.env
+.env.*
+
+# SDK and generated artifacts
+*.jar
+*.class
+*.iq
+*.prg
+*.prg.debug.xml
+__pycache__/
+*.pyc
+ciq-*/
+bin/
